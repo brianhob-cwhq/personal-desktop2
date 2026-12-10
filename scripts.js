@@ -20,5 +20,10 @@ function checkTime(i) {
     return i;
 }
 
+function saveNotes(){
+    var notes = document.querySelector("textarea").value
+    localStorage.setItem("notes", notes)
+}
+document.getElementById("savenote").onclick = saveNotes
 
-
+document.querySelector("textarea").value = localStorage.getItem("notes")

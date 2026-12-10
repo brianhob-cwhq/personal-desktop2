@@ -6,7 +6,7 @@
     <title>My Online Desktop</title>
     <link rel="stylesheet" href="style.css">
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="scripts.js"></script>
+    <script src="scripts.js" defer></script>
 </head>
 <body onload="startTime()">
     <div class="container">
@@ -16,7 +16,14 @@
             <div id="clock"></div>
         </div>
         <div class="main">
-           
+           <div class="widget" id="widget-1">
+            <h2>Notepad</h2>
+            <textarea></textarea>
+            <br>
+            <button id="savenote">Save</button>
+           </div>
+           <div class="widget" id="widget-2"></div>
+           <div class="widget" id="widget-3"></div>
         </div>
     </div>
 </body>

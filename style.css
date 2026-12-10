@@ -101,7 +101,13 @@ h1{
     border-radius: 10px;
 }
 
-
+textarea {
+    display: block;
+    margin: auto;
+    width: 80%;
+    height: 50vh;
+    font-size: 200%;
+}
 
 
 
